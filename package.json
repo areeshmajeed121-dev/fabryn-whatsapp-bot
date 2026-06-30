@@ -1,0 +1,13 @@
+{
+  "name": "ivar-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "IVAR Clothing WhatsApp keyword-based auto-reply bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2"
+  }
+}
